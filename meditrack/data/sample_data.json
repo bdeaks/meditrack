@@ -1,0 +1,75 @@
+{
+  "structures": [
+    {
+      "name": "Pharmacie Solidaire Centrale",
+      "type": "pharmacie_solidaire",
+      "city": "Paris",
+      "needs": ["Salbutamol", "Amoxicilline"]
+    },
+    {
+      "name": "Restos du Cœur - Paris 13",
+      "type": "association",
+      "city": "Paris",
+      "needs": ["Paracétamol", "Oméprazole"]
+    },
+    {
+      "name": "Médecins du Monde - Marseille",
+      "type": "centre_de_soins",
+      "city": "Marseille",
+      "needs": ["Lévothyroxine", "Salbutamol", "Oméprazole"]
+    }
+  ],
+  "inventory": [
+    {
+      "structure": "Pharmacie Solidaire Centrale",
+      "items": [
+        {"drug_name": "Paracétamol", "dosage": "500mg", "lot": "PCT-2024A", "quantity": 340, "expiry_date": "2027-03-15"},
+        {"drug_name": "Paracétamol", "dosage": "500mg", "lot": "PCT-2024B", "quantity": 120, "expiry_date": "2026-06-20"},
+        {"drug_name": "Amoxicilline", "dosage": "500mg", "lot": "AMX-3042", "quantity": 80, "expiry_date": "2025-12-01"},
+        {"drug_name": "Salbutamol", "dosage": "100µg", "lot": "SAL-8812", "quantity": 25, "expiry_date": "2026-09-10"},
+        {"drug_name": "Oméprazole", "dosage": "20mg", "lot": "OME-5517", "quantity": 200, "expiry_date": "2027-01-22"},
+        {"drug_name": "Lévothyroxine", "dosage": "100µg", "lot": "LEV-9903", "quantity": 45, "expiry_date": "2026-12-08"}
+      ]
+    },
+    {
+      "structure": "Restos du Cœur - Paris 13",
+      "items": [
+        {"drug_name": "Paracétamol", "dosage": "500mg", "lot": "PCT-2023C", "quantity": 15, "expiry_date": "2026-06-10"},
+        {"drug_name": "Paracétamol", "dosage": "500mg", "lot": "PCT-2023D", "quantity": 350, "expiry_date": "2026-07-28"},
+        {"drug_name": "Amoxicilline", "dosage": "500mg", "lot": "AMX-4117", "quantity": 55, "expiry_date": "2025-11-15"},
+        {"drug_name": "Oméprazole", "dosage": "20mg", "lot": "OME-2380", "quantity": 10, "expiry_date": "2027-04-05"},
+        {"drug_name": "Salbutamol", "dosage": "100µg", "lot": "SAL-4521", "quantity": 8, "expiry_date": "2025-08-20"}
+      ]
+    },
+    {
+      "structure": "Médecins du Monde - Marseille",
+      "items": [
+        {"drug_name": "Paracétamol", "dosage": "500mg", "lot": "PCT-2024E", "quantity": 0, "expiry_date": "2026-05-01"},
+        {"drug_name": "Lévothyroxine", "dosage": "100µg", "lot": "LEV-7721", "quantity": 12, "expiry_date": "2026-10-30"},
+        {"drug_name": "Salbutamol", "dosage": "100µg", "lot": "SAL-9932", "quantity": 5, "expiry_date": "2026-01-15"},
+        {"drug_name": "Oméprazole", "dosage": "20mg", "lot": "OME-1290", "quantity": 65, "expiry_date": "2027-06-01"},
+        {"drug_name": "Amoxicilline", "dosage": "500mg", "lot": "AMX-5640", "quantity": 0, "expiry_date": "2026-03-10"}
+      ]
+    }
+  ],
+  "donations": [
+    {
+      "from_structure": "Pharmacie Solidaire Centrale",
+      "to_structure": "Restos du Cœur - Paris 13",
+      "drug_name": "Paracétamol",
+      "dosage": "500mg",
+      "quantity": 100,
+      "date": "2026-05-15",
+      "reference": "DON-20260515-100"
+    },
+    {
+      "from_structure": "Pharmacie Solidaire Centrale",
+      "to_structure": "Médecins du Monde - Marseille",
+      "drug_name": "Oméprazole",
+      "dosage": "20mg",
+      "quantity": 50,
+      "date": "2026-05-22",
+      "reference": "DON-20260522-050"
+    }
+  ]
+}
