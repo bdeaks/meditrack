@@ -141,12 +141,17 @@ def cmd_report(args):
     print()
     print(f"   {bold('📦 Stock Overview')}")
     print(f"     Total medications: {report['total_medications']}")
-    print(f"     Total estimated value: {green(f'€{report["total_value_euro"]}')}")
+    total_val = report['total_value_euro']
+    print(f"     Total estimated value: {green(f'€{total_val}')}")
     print()
     print(f"   {bold('⚠️  Alerts')}")
-    print(f"     {red(f'Expired items: {report["expired_count"]} (€{report["wasted_value_euro"]} wasted)')}")
-    print(f"     {yellow(f'Nearing expiry: {report["near_expiry_count"]} items')}")
-    print(f"     {yellow(f'Low stock: {report["low_stock_count"]} items')}")
+    expired = report['expired_count']
+    wasted = report['wasted_value_euro']
+    print(f"     {red(f'Expired items: {expired} (€{wasted} wasted)')}")
+    near_exp = report['near_expiry_count']
+    print(f"     {yellow(f'Nearing expiry: {near_exp} items')}")
+    low_stk = report['low_stock_count']
+    print(f"     {yellow(f'Low stock: {low_stk} items')}")
     print()
     print(f"   {bold('🤝 Donations this period')}: {report['donations_this_month']} units redistributed")
     print()
